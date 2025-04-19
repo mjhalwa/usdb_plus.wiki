@@ -33,6 +33,14 @@ Examples
 - [Chrome - Getting Started with Extensions](https://developer.chrome.com/docs/extensions/get-started?hl=de)
 - [Chrome - Publish in Chrome Web Store](https://developer.chrome.com/docs/webstore/publish?hl=de)
 
+Chrome Web Store
+- [Developer Agreement](https://developer.chrome.com/docs/webstore/program-policies/terms)
+- [Datenschutzerklärung](https://policies.google.com/privacy?hl=de)
+- [Program Policies](https://developer.chrome.com/docs/webstore/program-policies)
+  - [Best Practices and Guidelines](https://developer.chrome.com/docs/webstore/program-policies/best-practices)
+  - [Code Readability Requirements](https://developer.chrome.com/docs/webstore/program-policies/code-readability)
+  - [Additional Requirements for the Manifest V3](https://developer.chrome.com/docs/webstore/program-policies/mv3-requirements)
+
 Examples
 
 - [Chrome - The hello world Extension](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world?hl=de)
