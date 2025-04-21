@@ -33,6 +33,13 @@ Examples
 - [Chrome - Getting Started with Extensions](https://developer.chrome.com/docs/extensions/get-started?hl=de)
 - [Chrome - Publish in Chrome Web Store](https://developer.chrome.com/docs/webstore/publish?hl=de)
 
+manifest.json
+
+- [manifest.icons](https://developer.chrome.com/docs/extensions/reference/manifest/icons?hl=de)
+
+  > Achtung:WebP- und SVG-Dateien werden nicht unterstützt.
+
+
 Chrome Web Store
 - [Developer Agreement](https://developer.chrome.com/docs/webstore/program-policies/terms)
 - [Datenschutzerklärung](https://policies.google.com/privacy?hl=de)
